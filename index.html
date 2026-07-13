@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Clock</title>
+
+    <!-- link css -->
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <div class="container">
+      <div class="main">
+        <div class="top">
+          <div class="top-left">
+            <p>Digital Clock</p>
+            <p>12/24 hour . Dark Mode Only</p>
+          </div>
+
+          <div class="top-right">
+            <span id="twelveHr" >12 hr</span>
+            <span id="twoFourHr" class="format-active">24 hr</span>
+          </div>
+        </div>
+
+        <div class="center">
+        <div class="clock-ui">
+          <div class="clock-main">
+            <span id="hour"></span>
+            <span>:</span>
+            <span id="minute"></span>
+            <span>:</span>
+            <span id="second"></span>
+          </div>
+          <span class="type"></span>
+        </div>
+        <div class="date-ui">
+          <span>
+            <span id="month"></span>
+            <span id="date"></span>
+            <span id="year"></span>
+          </span>
+          <span id="day"></span>
+        </div>
+      </div>
+      </div>
+    </div>
+
+    <!-- link js -->
+    <script src="./script.js"></script>
+  </body>
+</html>
