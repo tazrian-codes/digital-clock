@@ -1,6 +1,6 @@
 // DOM elements
 const twelveHrFormat = document.getElementById("twelveHr");
-const twoFourHrFormat = document.getElementById("twoFourHr");
+const twentyFourHrFormat = document.getElementById("twentyFourHr");
 let hour = document.getElementById("hour");
 let min = document.getElementById("minute");
 let sec = document.getElementById("second");
@@ -81,6 +81,14 @@ function clock() {
 
 toggleBtn.addEventListener("click", ()=>{
   isTwentyFourHourFormat = !isTwentyFourHourFormat;
+
+  if (isTwentyFourHourFormat) {
+    twelveHrFormat.classList.remove("format-active")
+    twentyFourHrFormat.classList.add("format-active")
+  } else {
+    twentyFourHrFormat.classList.remove("format-active")
+    twelveHrFormat.classList.add("format-active")
+  }
 })
 
 setInterval(clock, 1000);
